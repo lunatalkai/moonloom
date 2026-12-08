@@ -1,6 +1,6 @@
 ---
 name: moonloom
-description: LunaTalk role-card creation bundle for AI clients. Use when the user wants to create, improve, diagnose, theme, test, or publish a LunaTalk role card, MOD, worldbook, Theme V3 skin, or preview page, opening web page, cardCss, CSS, or display rules/regex (開場網頁／卡片樣式／顯示規則／正則), wants to set up or use the LunaTalk Card Writer MCP, or is unsure which Moonloom workflow applies. This file is the router; the specialized skills live under skills/ and their shared reference docs under references/ and examples/.
+description: LunaTalk creation bundle for AI clients. Use for chat presets (聊天預設, SillyTavern/Suki JSON), role cards, MODs, worldbooks, Theme V3 skins, preview pages, opening web pages, cardCss, CSS, or display rules/regex (開場網頁／卡片樣式／顯示規則／正則), for LunaTalk Card Writer MCP setup or use, or when the Moonloom workflow is unclear. Specialized skills live under skills/ and shared guides under references/.
 repository: https://github.com/lunatalkai/moonloom
 license: MIT
 ---
@@ -46,6 +46,9 @@ response contracts are in `references/card-writer-mcp.md`; client setup, auth
 posture, and stage gates are in `references/mcp-client-workflow.md`.
 
 ## Skill routing
+
+For authoring, importing, validating, or selecting a chat preset, read
+[Write a LunaTalk chat preset](references/chat-preset-authoring.md).
 
 Start with the task's current bottleneck. Earlier rows are upstream of later
 rows: if an upstream layer is unresolved, route there first.

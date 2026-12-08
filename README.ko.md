@@ -11,6 +11,8 @@ Moonloom은 LunaTalk의 창작 도구 모음입니다. 평소 쓰던 AI 어시�
 오프닝 웹 페이지, 카드 CSS, 표시 규칙(정규식)의 작성 예제와 저장 절차:
 [Opening pages, card CSS, and display rules](references/opening-page-and-card-css.md) (English).
 
+채팅 프리셋을 작성하거나 가져오려면 [LunaTalk 채팅 프리셋 작성 가이드](references/chat-preset-authoring.md)(영어)를 참고하세요.
+
 ## 시작하기 전에
 
 - LunaTalk 계정. 카드는 본인 계정 아래에 만들어지며, 제출하기 전까지 비공개입니다.

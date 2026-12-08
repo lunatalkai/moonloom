@@ -11,6 +11,8 @@ Moonloom は LunaTalk の創作ツールキットです。ふだん使ってい�
 開場ウェブページ、カード CSS、表示ルール（正規表現）の書き方・例・保存手順：
 [Opening pages, card CSS, and display rules](references/opening-page-and-card-css.md) (English).
 
+チャットプリセットを作成・インポートするには、[LunaTalk チャットプリセット作成ガイド](references/chat-preset-authoring.md)（英語）を参照してください。
+
 ## はじめる前に
 
 - LunaTalk のアカウント。カードはあなたのアカウントの下に作られ、提出するまで

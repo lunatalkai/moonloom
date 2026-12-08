@@ -1,6 +1,6 @@
 ---
 name: using-moonloom
-description: Use when routing Moonloom/LunaTalk creation work: opening web pages, cardCss/CSS, display rules/regex (開場網頁／卡片樣式／顯示規則／正則), role cards, end-to-end creation, MCP setup, private edits, premise/tension/state, samples/originality, profile/visual/language/talkExample, Theme V3/XMLV3, render, simulation, agent vs one-shot, iteration, publishing, guardrails, benchmark handoff reports, Benchmark report packet, or skill uncertainty.
+description: Use when routing Moonloom/LunaTalk creation work: chat presets (聊天預設, SillyTavern/Suki JSON), opening web pages, cardCss/CSS, display rules/regex (開場網頁／卡片樣式／顯示規則／正則), role cards, end-to-end creation, MCP setup, private edits, premise/tension/state, samples/originality, profile/visual/language/talkExample, Theme V3/XMLV3, render, simulation, agent vs one-shot, iteration, publishing, guardrails, benchmark handoff reports, Benchmark report packet, or skill uncertainty.
 ---
 
 # Using Moonloom
@@ -72,6 +72,10 @@ benchmark, or collaboration. If several routes are plausible, choose the first
 decisive bottleneck and list delayed routes under `do not do yet`.
 
 ## Skill routing
+
+- Chat preset / 聊天預設, including importing a SillyTavern or Suki chat
+  preset, editing its JSON, or selecting one for a card or account: read
+  `../../references/chat-preset-authoring.md`.
 
 - Opening web page / 開場網頁, `openingPage`, card CSS / 卡片樣式, `cardCss`,
   selector mapping, display rules / 顯示規則, or regex / 正則: use
