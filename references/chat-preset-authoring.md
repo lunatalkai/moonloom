@@ -108,6 +108,20 @@ context after it. A provider can reuse more of the earlier prompt when that
 prefix stays identical between turns. Cache reuse also depends on the
 model, provider and how the conversation changes.
 
+Use `{{preferredReplyLanguageName}}` for the player's current interface
+language in its own writing system, such as `繁體中文` or `日本語`. Use
+`{{preferredReplyLanguage}}` if your preset needs the language code. The
+supported code and name pairs are `zh-Hant` / `繁體中文`, `zh-Hans` /
+`简体中文`, `en` / `English`, `ja` / `日本語`, and `ko` / `한국어`.
+
+For example, put `When the player language is provided, reply in {{preferredReplyLanguageName}}.`
+in a text block after `chatHistory`. The account's language is used when
+the request omits the interface language. Both macros expand to empty
+strings when the language is unavailable or unsupported, so write the
+instruction to work when the value is blank. A macro before `chatHistory`
+still expands, and the compatibility report warns that the prompt prefix
+can vary.
+
 Text entries can use `{{char}}` (or `{{character}}`) and `{{user}}` for names.
 Use `{{// note}}` for an author comment and `{{trim}}` to remove adjacent
 line breaks. To position the current player input yourself, add
